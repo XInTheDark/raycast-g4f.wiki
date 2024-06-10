@@ -1,4 +1,7 @@
 # Help Page: AI Chat
+
+Chat with GPT in a conversation using the AI Chat command! **All your chats are saved within Raycast, so you can always return to them later.**
+
 ## User interface
 ### Default layout
 <image src=https://github.com/XInTheDark/raycast-g4f/assets/61100393/e9bf078c-dac8-48d6-a49a-beb2740356fe width=600>
