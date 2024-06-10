@@ -1,4 +1,3 @@
-# Help page: Custom AI Commands
 Custom AI Commands allow you to create your own commands!
 
 As opposed to using predefined commands like `Summarize` or `Explain`, you can write your own custom instructions and prompts.
