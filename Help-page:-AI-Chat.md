@@ -1,5 +1,3 @@
-# Help page: AI Chat
-
 Chat with GPT in a conversation using the AI Chat command! **All your chats are saved within Raycast, so you can always return to them later.**
 
 ## User interface
