@@ -1,5 +1,7 @@
 The available models vary for different providers. **If you don't know how to choose, it's recommended to stay with the default!**
 
+When copying a model name, copy the entire line, i.e. **both the name and the ID behind it**. For example, to use "neverendingDream_v122", I would copy `neverendingDream_v122.safetensors [f964ceeb]`.
+
 ## List of available models: Prodia
 
     3Guofeng3_v34.safetensors [50f420de]
