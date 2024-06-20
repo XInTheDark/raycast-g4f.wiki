@@ -1,6 +1,6 @@
 # Dynamic Placeholders
 
-![Dynamic Placeholders](https://images.spr.so/cdn-cgi/imagedelivery/j42No7y-dcokJuNgXeA0ig/08fe0064-894e-4c68-9a95-921d85749582/Frame_10-2/w=256,quality=90,fit=scale-down)
+![Dynamic Placeholders](https://images.spr.so/cdn-cgi/imagedelivery/j42No7y-dcokJuNgXeA0ig/08fe0064-894e-4c68-9a95-921d85749582/Frame_10-2/w=64,quality=90,fit=scale-down)
 
 You can make your [snippets](https://manual.raycast.com/snippets) and [AI commands](https://manual.raycast.com/ai) dynamic with placeholders. The supported placeholders are:
 
