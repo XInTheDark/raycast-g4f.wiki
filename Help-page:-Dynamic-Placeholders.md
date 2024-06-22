@@ -14,7 +14,6 @@ The supported placeholders are:
 |---|---|---|
 | Clipboard Text | `{clipboard}` | Inserts your last copied text. The placeholder will be removed from the snippet when you use it if you have not copied any text recently. |
 | Snippets | `{snippet name="…"}` | Inserts the content of the referenced snippet. *Only snippets which aren’t referencing other snippets can be inserted.* |
-| Cursor Position1 | `{cursor}` | Moves cursor to the position when pasted directly into an app or injected. Please note that a snippet can contain only one placeholder of this type. |
 | Date | `{date}` | Inserts only the current date like 1 Jun 2022. |
 | Time | `{time}` | Inserts only the current time like 3:05 pm. |
 | Date & Time | `{datetime}` | Inserts both date and time like 1 Jun 2022 at 6:45 pm. |
