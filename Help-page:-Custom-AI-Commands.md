@@ -13,7 +13,7 @@ Press `enter` or select "Create Command" to make your first custom command!
 Let's say you want to tell the AI to rephrase some text as a tweet. To do this is extremely simple with Custom AI commands!
 1. Enter a memorable name so you can easily find and run it later, e.g. "Rephrase as Tweet".
 2. Enter a suitable prompt. For example, you can write something like "Rephrase the following text to make it a tweet".
-3. Here's the fun part! To achieve the required functionality, you'll need to add a special parameter that tells the extension to pass the selected text or input text to the AI. For instance, `{selection}` gets the input (selected) text. 
+3. Here's the fun part! To achieve the required functionality, you'll need to add a special parameter that tells the extension to pass the selected text or input text to the AI. For instance, `{input}` or `{selection}` gets the input (selected) text. 
 
 ℹ️ **We call this feature _dynamic placeholders_, and you can [read more about them here](https://github.com/XInTheDark/raycast-g4f/wiki/Help-page:-Dynamic-Placeholders).**
 
