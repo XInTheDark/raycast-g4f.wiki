@@ -8,9 +8,19 @@ Raycast-g4f implements dynamic placeholders to closely match Raycast AI, enablin
 
 The supported placeholders are:
 
-<table><tbody><tr><td><p><span><strong>Name</strong></span></p></td><td><p><span><strong>Placeholder</strong></span></p></td><td><p><span><strong>Description</strong></span></p></td></tr><tr><td><p><span>Clipboard Text</span></p></td><td><p><span><code>{clipboard}</code></span></p></td><td><p><span>Inserts your last copied text. The placeholder will be removed from the snippet when you use it if you have not copied any text recently.</span></p></td></tr><tr><td><p><span>Snippets</span></p></td><td><p><span><code>{snippet name="…"}</code></span></p></td><td><p><span>Inserts the content of the referenced snippet. <em>Only snippets which aren’t referencing other snippets can be inserted.</em></span></p></td></tr><tr><td><p><span>Cursor Position<span><span id=""><span><span id="e7dea4af-a45c-4b4f-9a13-f0ea706422e3"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>1</mn></msup></mrow><annotation encoding="application/x-tex">^1</annotation></semantics></math></span></span></span></span></span></p></td><td><p><span><code>{cursor}</code></span></p></td><td><p><span>Moves cursor to the position when pasted directly into an app or injected. Please note that a snippet can contain only one placeholder of this type.</span></p></td></tr><tr><td><p><span>Date<span><span id=""><span><span id="a2f7f65d-7f24-466d-a8f0-d8868ee32a2d"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>1</mn></msup></mrow><annotation encoding="application/x-tex">^1</annotation></semantics></math></span></span></span></span><span><span id=""><span><span id="520cd882-51a3-45aa-baba-1601634d8978"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">^3</annotation></semantics></math></span></span></span></span></span></p></td><td><p><span><code>{date}</code></span></p></td><td><p><span>Inserts only the current date like 1 Jun 2022.</span></p></td></tr><tr><td><p><span>Time<span><span id=""><span><span id="0450143c-411f-4cd0-b212-80c199a20d5b"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>1</mn></msup></mrow><annotation encoding="application/x-tex">^1</annotation></semantics></math></span></span></span></span><span><span id=""><span><span id="af5c08d5-9dd6-425f-b9d6-5f69f5ff399d"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">^3</annotation></semantics></math></span></span></span></span></span></p></td><td><p><span><code>{time}</code></span></p></td><td><p><span>Inserts only the current time like 3:05 pm.</span></p></td></tr><tr><td><p><span>Date &amp; Time<span><span id=""><span><span id="d8ad3a2e-3c79-4a54-abb1-23768bde0b64"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>1</mn></msup></mrow><annotation encoding="application/x-tex">^1</annotation></semantics></math></span></span></span></span><span><span id=""><span><span id="da7d34fa-842c-420b-acb5-982b236f5251"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">^3</annotation></semantics></math></span></span></span></span></span></p></td><td><p><span><code>{datetime}</code></span></p></td><td><p><span>Inserts both date and time like 1 Jun 2022 at 6:45 pm.</span></p></td></tr><tr><td><p><span>Weekday<span><span id=""><span><span id="beaee652-0e88-4247-ae1d-521245263795"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>1</mn></msup></mrow><annotation encoding="application/x-tex">^1</annotation></semantics></math></span></span></span></span><span><span id=""><span><span id="d1931499-ab0c-4a58-af1c-78fb7e7bedbf"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">^3</annotation></semantics></math></span></span></span></span></span></p></td><td><p><span><code>{day}</code></span></p></td><td><p><span>Inserts the day of the week like Monday.</span></p></td></tr><tr><td><p><span>UUID<span><span id=""><span><span id="5e125d6a-61bf-48e6-9e7c-b788801402b6"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>1</mn></msup></mrow><annotation encoding="application/x-tex">^1</annotation></semantics></math></span></span></span></span><span><span id=""><span><span id="d10e0662-544b-4d27-8bce-fb1e469eda2b"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">^3</annotation></semantics></math></span></span></span></span></span></p></td><td><p><span><code>{uuid}</code></span></p></td><td><p><span>Inserts a universally unique value, such as “E621E1F8-C36C-495A-93FC-0C247A3E6E5F”.</span></p></td></tr><tr><td><p><span>Selected Text<span><span id=""><span><span id="392b6a43-b3b7-462f-be8b-cd93643ca072"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">^2</annotation></semantics></math></span></span></span></span></span></p></td><td><p><span><code>{selection}</code></span></p></td><td><p><span>Inserts the selected text from the frontmost application. In the context of the <code>AI Chat</code>, the previous message will be inserted instead.</span></p></td></tr><tr><td><p><span>Argument</span></p></td><td><p><span><code>{argument}</code></span></p></td><td><p><span>Add an input in the search bar. The placeholder will be replaced by the argument’s value. <em>You can add a maximum of 3 different arguments.</em></span></p></td></tr><tr><td><p><span>Focused Browser Tab<span><span id=""><span><span id="20a5b9f1-2dad-4b74-9f9a-86a7fa155473"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">^2</annotation></semantics></math></span></span></span></span><span><span id=""><span><span id="a4e39e86-2933-4511-9f06-b43aba8992d0"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow></mrow><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">^4</annotation></semantics></math></span></span></span></span></span></p></td><td><p><span><code>{browser-tab}</code></span></p></td><td><p><span>Inserts the content of the focused browser tab.</span></p></td></tr></tbody></table>
+## Snippet Placeholders
 
-$^1$ _Only available in Snippets_ $^2$ _Only available in AI Commands_ _$^3$_ _Only available in Quicklinks_ $^4$ _Only available when the_ _[Browser Extension](https://raycast.com/browser-extension)_ _is installed_
+| Name | Placeholder | Description |
+|---|---|---|
+| Clipboard Text | `{clipboard}` | Inserts your last copied text. The placeholder will be removed from the snippet when you use it if you have not copied any text recently. |
+| Snippets | `{snippet name="…"}` | Inserts the content of the referenced snippet. *Only snippets which aren’t referencing other snippets can be inserted.* |
+| Cursor Position1 | `{cursor}` | Moves cursor to the position when pasted directly into an app or injected. Please note that a snippet can contain only one placeholder of this type. |
+| Date | `{date}` | Inserts only the current date like 1 Jun 2022. |
+| Time | `{time}` | Inserts only the current time like 3:05 pm. |
+| Date & Time | `{datetime}` | Inserts both date and time like 1 Jun 2022 at 6:45 pm. |
+| Weekday | `{day}` | Inserts the day of the week like Monday. |
+| UUID | `{uuid}` | Inserts a universally unique value, such as “E621E1F8-C36C-495A-93FC-0C247A3E6E5F”. |
+| Selected Text | `{selection}` | Inserts the selected text from the frontmost application. In the context of the `AI Chat`, the previous message will be inserted instead. |
 
 ### Modifiers
 
@@ -56,9 +66,7 @@ For example, you can write placeholders like the following
 -   `{day offset=-3d}`
 -   `{datetime offset=+1h}`
 
-ℹ️
-
-Please note that there should not be any space after the symbol. For example, `**{date offset="+ 2d"}**` is not a valid placeholder.
+ℹ️ Please note that there should not be any space after the symbol. For example, `**{date offset="+ 2d"}**` is not a valid placeholder.
 
 As you can see in the below image, whenever you enter a proper placeholder, the curly braces will turn blue to indicate it. If your keyword or modifier is different from what is described above, you will see the braces remain in the same text color.
 
@@ -74,7 +82,21 @@ Apart from the four system defined date placeholders, you can create date placeh
 
 Here are some more examples of date placeholders with custom formats and their expected output.
 
-<table><tbody><tr><td><p><span><strong>Placeholder</strong></span></p></td><td><p><span><strong>Output</strong></span></p></td></tr><tr><td><p><span><code>{date format="EEEE, MMM d, yyyy"}</code></span></p></td><td><p><span>Wednesday, Jun 15, 2022</span></p></td></tr><tr><td><p><span><code>{date format="MM/dd/yyyy"}</code></span></p></td><td><p><span>06/15/2022</span></p></td></tr><tr><td><p><span><code>{date format="MM-dd-yyyy HH:mm"}</code></span></p></td><td><p><span>06-15-2022 13:44</span></p></td></tr><tr><td><p><span><code>{date format="MMM d, h:mm a"}</code></span></p></td><td><p><span>Jun 15, 1:44 PM</span></p></td></tr><tr><td><p><span><code>{date format="MMMM yyyy"}</code></span></p></td><td><p><span>June 2022</span></p></td></tr><tr><td><p><span><code>{date format="MMM d, yyyy"}</code></span></p></td><td><p><span>Jun 15, 2022</span></p></td></tr><tr><td><p><span><code>{date format="E, d MMM yyyy HH:mm:ss Z"}</code></span></p></td><td><p><span>Wed, 15 Jun 2022 13:44:39 +0000</span></p></td></tr><tr><td><p><span><code>{date format="yyyy-MM-dd'T'HH:mm:ssZ"}</code></span></p></td><td><p><span>2022-06-15T13:44:39+0000</span></p></td></tr><tr><td><p><span><code>{date format="dd.MM.yy"}</code></span></p></td><td><p><span>15.06.22</span></p></td></tr><tr><td><p><span><code>{date format="HH:mm:ss.SSS"}</code></span></p></td><td><p><span>13:44:39.945</span></p></td></tr></tbody></table>
+## Date Formatting Examples
+
+| Placeholder | Output |
+|---|---|
+| `{date format="EEEE, MMM d, yyyy"}` | Wednesday, Jun 15, 2022 |
+| `{date format="MM/dd/yyyy"}` | 06/15/2022 |
+| `{date format="MM-dd-yyyy HH:mm"}` | 06-15-2022 13:44 |
+| `{date format="MMM d, h:mm a"}` | Jun 15, 1:44 PM |
+| `{date format="MMMM yyyy"}` | June 2022 |
+| `{date format="MMM d, yyyy"}` | Jun 15, 2022 |
+| `{date format="E, d MMM yyyy HH:mm:ss Z"}` | Wed, 15 Jun 2022 13:44:39 +0000 |
+| `{date format="yyyy-MM-dd'T'HH:mm:ssZ"}` | 2022-06-15T13:44:39+0000 |
+| `{date format="dd.MM.yy"}` | 15.06.22 |
+| `{date format="HH:mm:ss.SSS"}` | 13:44:39.945 | 
+
 
 Points to Note:
 
