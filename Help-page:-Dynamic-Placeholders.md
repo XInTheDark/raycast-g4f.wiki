@@ -32,10 +32,3 @@ There are five different modifiers:
 -   `json-stringify` → transforms `Foo "Bar"` into `"Foo \"Bar\""`. It makes sure that the value can be used as a JSON string.
 
 You can specify multiple modifiers in a row: `{clipboard | trim | uppercase}`.
-
-Depending on where the dynamic placeholder is used (eg. Snippet, AI Commands, or Quicklinks), Raycast might apply some default formatting the its value:
-
--   Quicklinks → All special characters are percent-encoded as this is ensure that the link stays valid
--   AI Commands → The placeholders are wrapped with `"""` to make sure the AI understand third delimitation
-
-If you do not want this default formatting to apply to a placeholder, you can use the special `raw` modifier (eg. `{clipboard | raw}`).
