@@ -17,7 +17,6 @@ The supported placeholders are:
 | Time | `{time}` | Inserts only the current time like 3:05 pm. |
 | Date & Time | `{datetime}` | Inserts both date and time like 1 Jun 2022 at 6:45 pm. |
 | Weekday | `{day}` | Inserts the day of the week like Monday. |
-| UUID | `{uuid}` | Inserts a universally unique value, such as “E621E1F8-C36C-495A-93FC-0C247A3E6E5F”. |
 | Selected Text | `{selection}` | Inserts the selected text from the frontmost application. In the context of the `AI Chat`, the previous message will be inserted instead. |
 
 ### Modifiers
