@@ -24,7 +24,7 @@ The supported placeholders are:
 
 Using modifiers, you can change the value of a dynamic placeholder using the `{clipboard | uppercase}` syntax. It works on all placeholders.
 
-There are four different modifiers:
+There are five different modifiers:
 
 -   `uppercase` → transforms `Foo` into `FOO`.
 -   `lowercase` → transforms `Foo` into `foo`.
