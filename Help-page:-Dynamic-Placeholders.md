@@ -12,12 +12,12 @@ The supported placeholders are:
 
 | Name | Placeholder | Description |
 |---|---|---|
+| Selected Text | `{selection}` or `{input}` | Inserts the selected text from the frontmost application. In the context of the `AI Chat`, the previous message will be inserted instead. |
 | Clipboard Text | `{clipboard}` | Inserts your last copied text. The placeholder will be removed from the snippet when you use it if you have not copied any text recently. |
 | Date | `{date}` | Inserts only the current date like 1 Jun 2022. |
 | Time | `{time}` | Inserts only the current time like 3:05 pm. |
 | Date & Time | `{datetime}` | Inserts both date and time like 1 Jun 2022 at 6:45 pm. |
 | Weekday | `{day}` | Inserts the day of the week like Monday. |
-| Selected Text | `{selection}` | Inserts the selected text from the frontmost application. In the context of the `AI Chat`, the previous message will be inserted instead. |
 
 ### Modifiers
 
