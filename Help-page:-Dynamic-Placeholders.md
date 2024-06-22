@@ -51,9 +51,7 @@ A modifier is made up of 3 components,
 -   the symbol is followed by a number
 -   at the end we have a single letter representing the unit of the offset. You can use “m” for minutes, “h” for hours, “d” for days, “M” for months and “y” for years.
 
-ℹ️
-
-Please note that a small “m” is used for minutes and a capital “M” is used for months. All units are case sensitive.
+ℹ️ Please note that a small “m” is used for minutes and a capital “M” is used for months. All units are case sensitive.
 
 You should use spaces inside the braces to separate the modifier from the keyword. Also, you can add multiple modifiers in a single placeholder each separated by a single space.
 
