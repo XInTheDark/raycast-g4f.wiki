@@ -1,4 +1,6 @@
-Raycast-g4f supports integration with the gpt4free project: https://github.com/xtekky/gpt4free. You can host your own gpt4free API locally, and connect it to the extension. **Raycast-g4f automatically ensures that this API has very little impact on power and memory usage (read more below).**
+Raycast-g4f supports integration with the gpt4free project: https://github.com/xtekky/gpt4free. You can host your own gpt4free API locally, and connect it to the extension. This opens up many possibilities, allowing for a great variety of up-to-date providers.
+
+**Raycast-g4f automatically ensures that this API has very little impact on power and memory usage (read more below).**
 
 ## Getting started
 
@@ -24,6 +26,11 @@ INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://0.0.0.0:1337 (Press CTRL+C to quit)
 ```
+
+### Updating
+Updating the g4f API is the responsibility of the user. It keeps the API and provider functionalities up-to-date.
+To update, simply run the installation commands again: `pip install -U g4f` or `python3 -m pip install -U g4f`.
+
 
 ### Configuration
 The next step is to integrate gpt4free in raycast-g4f! Follow these instructions:
