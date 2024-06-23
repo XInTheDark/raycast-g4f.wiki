@@ -38,7 +38,7 @@ To use the API in AI Chat, simply select **"GPT4Free Local API"** in the provide
 
 Similarly, to also use the API in AI commands, select **"GPT4Free Local API"** as the default provider in the preferences.
 
-When you send a query to the API, the G4F executable is **automatically started**. It is also then terminated after a set duration (see [the Timeout option](#timeout)).
+When you send a query to the API, the G4F executable is **automatically started**. To save resources, it is also then terminated after a set duration (see [the Timeout option](#timeout)).
 
 ## Options
 ### Timeout
