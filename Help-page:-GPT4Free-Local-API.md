@@ -27,9 +27,9 @@ INFO:     Application startup complete.
 INFO:     Uvicorn running on http://0.0.0.0:1337 (Press CTRL+C to quit)
 ```
 
-### Updating
-Updating the g4f API is the responsibility of the user. It keeps the API and provider functionalities up-to-date.
-To update, simply run the installation commands again: `pip install -U g4f` or `python3 -m pip install -U g4f`.
+> [!NOTE]
+> Updating the g4f API is the responsibility of the user. It keeps the API and provider functionalities up-to-date.
+> To update, simply run the installation commands again: `pip install -U g4f` or `python3 -m pip install -U g4f`.
 
 
 ### Configuration
@@ -39,6 +39,9 @@ The next step is to integrate gpt4free in raycast-g4f! Follow these instructions
 3. Run the "Configure GPT4Free Local API" command in Raycast.
 4. Paste the the path you just copied into the box labelled "G4F Executable Path".
 5. [OPTIONAL] Select your preferred model from the dropdown. **Note that many models are non-functional, and the default model has the highest chance of working.** You can see the full model list in [the project homepage](https://github.com/xtekky/gpt4free/blob/main/README.md).
+
+> [!NOTE]
+> The model list only loads when the gpt4free API is running.
 
 ### Usage
 To use the API in AI Chat, simply select **"GPT4Free Local API"** in the providers dropdown.
