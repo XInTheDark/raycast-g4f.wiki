@@ -39,9 +39,11 @@ The next step is to integrate gpt4free in raycast-g4f! Follow these instructions
 3. Run the "Configure GPT4Free Local API" command in Raycast.
 4. Paste the the path you just copied into the box labelled "G4F Executable Path".
 5. [OPTIONAL] Select your preferred model from the dropdown. **Note that many models are non-functional, and the default model has the highest chance of working.** You can see the full model list in [the project homepage](https://github.com/xtekky/gpt4free/blob/main/README.md).
+6. [OPTIONAL] Enter your preferred provider. This forces the API to use the specified provider, even if it's unavailable or non-functional.
 
 > [!NOTE]
 > The model list only loads when the gpt4free API is running.
+> It's also not recommended to manually specify the provider.
 
 ### Usage
 To use the API in AI Chat, simply select **"GPT4Free Local API"** in the providers dropdown.
