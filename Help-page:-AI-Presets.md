@@ -8,6 +8,6 @@ Launch the `AI Presets` command:
 And select "Create Preset" to get started.
 
 ## Using a preset
-To use a preset, just select the preset name when creating a new chat in AI Chat. You're good to go!
+To use a preset, just select the preset name when creating a new chat in AI Chat. You're good to go! Your custom settings will now be applied to this chat.
 
 <image src=https://github.com/user-attachments/assets/9c487259-c642-464f-a0e2-cfd0bc6c63ee width=600>
