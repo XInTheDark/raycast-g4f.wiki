@@ -1,0 +1,5 @@
+![raycast-g4f-1](https://github.com/user-attachments/assets/1085b901-c72f-4bd9-9a37-473057e95393)
+![raycast-g4f-2](https://github.com/user-attachments/assets/fb74f124-f1ac-4957-928e-363394ac0c3b)
+![raycast-g4f-3](https://github.com/user-attachments/assets/cf425e1a-8eaa-49d1-af31-e5fe8c6702db)
+![raycast-g4f-4](https://github.com/user-attachments/assets/7ab0da34-8f4d-4414-9548-901336e85588)
+![raycast-g4f-5](https://github.com/user-attachments/assets/71156ad3-9b2a-4d43-91b2-7c0f5a36e3ec)
