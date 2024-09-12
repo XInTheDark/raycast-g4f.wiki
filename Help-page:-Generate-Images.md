@@ -71,3 +71,15 @@ When copying a model name, copy the entire line, i.e. **both the name and the ID
     dynavisionXL_0411.safetensors [c39cc051]
     juggernautXL_v45.safetensors [e75f5471]
     realismEngineSDXL_v10.safetensors [af771c3f]
+
+## List of available models: Rocks
+
+    flux
+    flux-realism
+    flux-anime
+    flux-3d
+    flux-disney
+    flux-pixel
+    flux-4o
+    any-dark
+
