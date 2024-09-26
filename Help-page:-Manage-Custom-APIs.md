@@ -1,6 +1,7 @@
 Raycast-g4f supports integration with 
 * the gpt4free project: https://github.com/xtekky/gpt4free. This lets you use various GPT providers for free.
 * the Ollama project: https://ollama.com. This lets you run models locally.
+* any custom OpenAI-compatible API. You can also bring your own API Key and JSON config.
 
 You can host your own gpt4free and Ollama APIs locally, and connect them to the extension. This opens up many possibilities, allowing for a great variety of up-to-date providers.
 
@@ -38,7 +39,7 @@ INFO:     Uvicorn running on http://0.0.0.0:1337 (Press CTRL+C to quit)
 The next step is to integrate gpt4free in raycast-g4f! Follow these instructions:
 1. Run `which g4f` in the terminal. It should output a file path. Copy the entire output. _As an example,_ it outputs `/opt/homebrew/bin/g4f` for me.
 2. Run `g4f api` in the terminal, if you haven't already done so.
-3. Run the "Configure Local APIs" command in Raycast.
+3. Run the "Manage Custom APIs" command in Raycast.
 4. Paste the the path you just copied into the box labelled "G4F Executable Path".
 5. [OPTIONAL] Select your preferred model from the dropdown. **Note that many models are non-functional, and the default model has the highest chance of working.** You can see the full model list in [the project homepage](https://github.com/xtekky/gpt4free/blob/main/README.md).
 6. [OPTIONAL] Enter your preferred provider. This forces the API to use the specified provider, even if it's unavailable or non-functional.
@@ -63,8 +64,23 @@ Raycast-g4f automatically ensures that the gpt4free local API has very little im
 ### Installation
 1. Install Ollama from their website: https://ollama.com/download.
 2. Follow the official instructions and download your preferred model.
-3. Launch the "Configure Local APIs" command in Raycast.
+3. Launch the "Manage Custom APIs" command in Raycast.
 4. Look for the dropdown labelled "Ollama Model". If your Ollama installation is functional, a list of your installed models should automatically show up. Select the model you want to use.
 
 ### Usage
 Similar to the G4F local API, just select "Ollama Local API" as your provider. You're good to go!
+
+## Getting started: Custom OpenAI-compatible API
+
+### Setup
+1. Launch "Manage Custom APIs".
+2. Scroll to the section on "Configure a custom OpenAI-compatible API".
+3. Enter the API URL, API Key (optional) and any JSON config (optional).
+4. Select the "Custom OpenAI-compatible API" provider in the extension preferences, or in the AI Chat settings dropdown.
+
+
+
+
+
+## Notes
+1. The "Manage Custom APIs" command was known as "Configure Local APIs" before v3.7.
