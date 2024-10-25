@@ -18,6 +18,7 @@ The supported placeholders are:
 | Time | `{time}` | Inserts only the current time like 3:05 pm. |
 | Date & Time | `{datetime}` | Inserts both date and time like 1 Jun 2022 at 6:45 pm. |
 | Weekday | `{day}` | Inserts the day of the week like Monday. |
+| Browser Tab | `{browser-tab}` | Inserts the text from the current browser tab. Requires the [Browser Extension][browser-extension] to be installed.
 
 ### Modifiers
 
@@ -32,3 +33,6 @@ There are five different modifiers:
 -   `json-stringify` → transforms `Foo "Bar"` into `"Foo \"Bar\""`. It makes sure that the value can be used as a JSON string.
 
 You can specify multiple modifiers in a row: `{clipboard | trim | uppercase}`.
+
+
+[browser-extension]: https://www.raycast.com/browser-extension
