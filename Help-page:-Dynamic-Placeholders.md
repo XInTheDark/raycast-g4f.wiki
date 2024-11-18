@@ -4,7 +4,7 @@ _Currently, Dynamic Placeholders are available only in Custom AI Commands. Howev
 
 ![Dynamic Placeholders](https://images.spr.so/cdn-cgi/imagedelivery/j42No7y-dcokJuNgXeA0ig/08fe0064-894e-4c68-9a95-921d85749582/Frame_10-2/w=64,quality=90,fit=scale-down)
 
-Raycast-g4f implements dynamic placeholders to closely match Raycast AI, enabling portability.
+Raycast-g4f implements dynamic placeholders to closely match Raycast AI, enabling portability. As of the latest version, we also offer some additional placeholders to support advanced usage.
 
 The supported placeholders are:
 
@@ -19,6 +19,7 @@ The supported placeholders are:
 | Date & Time | `{datetime}` | Inserts both date and time like 1 Jun 2022 at 6:45 pm. |
 | Weekday | `{day}` | Inserts the day of the week like Monday. |
 | Browser Tab | `{browser-tab}` | Inserts the text from the current browser tab. Requires the [Browser Extension][browser-extension] to be installed. |
+| Shell Command | `{shell}` | Inserts the result of a shell command. Example: `{shell \| echo "Hello"}`. |
 
 ### Modifiers
 
@@ -33,6 +34,13 @@ There are five different modifiers:
 -   `json-stringify` → transforms `Foo "Bar"` into `"Foo \"Bar\""`. It makes sure that the value can be used as a JSON string.
 
 You can specify multiple modifiers in a row: `{clipboard | trim | uppercase}`.
+
+### Advanced usage
+
+Here are some tips and notes to help you turn Dynamic Placeholders into an extremely powerful and versatile tool.
+
+- You can **nest** placeholders, and they will be processed in depth-first order (inner placeholders are processed first). Example:
+`{shell | cat "{shell | osascript -e 'tell application "Finder" to get POSIX path of first item of (selection as alias list)'}"}` loads the content of the currently selected file. Notice how we nested a `shell` placeholder inside another. Neat!
 
 
 [browser-extension]: https://www.raycast.com/browser-extension
