@@ -15,3 +15,16 @@ Raycast-g4f supports integration with any custom **OpenAI-compatible API**. This
 
 > [!TIP]
 > You can also set a custom model as the default in the "Default Model" preference.
+
+## Getting started: Ollama
+
+Connecting Ollama is basically the same as adding a custom API!
+- Set the API URL to your Ollama server URL (e.g. the default is http://localhost:11434)
+- Optionally, set a JSON config, such as:
+```json
+{
+    "ctx_size": 4096,
+    "num_predict": 512
+}
+```
+
