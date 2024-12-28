@@ -1,9 +1,8 @@
 AI Presets allow you to create your own chat templates. You can create new presets and specify the model, system instructions and creativity settings. Your presets can then be used in AI Chat, so you don't have to enter the same settings for every new chat.
 
 ## Creating a preset
-Launch the `Manage AI Presets` command:
-
-<image src=https://github.com/user-attachments/assets/ffc252b3-7e6b-4fa3-ae6a-20292021e9f4 width=600>
+- Launch the "Preferences" command
+- Select "Manage AI Presets"
 
 And select "Create Preset" to get started.
 
