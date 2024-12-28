@@ -27,4 +27,4 @@ Connecting Ollama is basically the same as adding a custom API!
     "num_predict": 512
 }
 ```
-
+- You're all good to go! Just make sure your Ollama server is running when you use the extension.
