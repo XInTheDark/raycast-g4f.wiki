@@ -19,7 +19,7 @@ Raycast-g4f supports integration with any custom **OpenAI-compatible API**. This
 ## Getting started: Ollama
 
 Connecting Ollama is basically the same as adding a custom API!
-- Set the API URL to your Ollama server URL (e.g. the default is http://localhost:11434)
+- Set the API URL to your Ollama server URL (e.g. the default is http://localhost:11434/v1). Make sure to use the OpenAI-compatible endpoint.
 - Optionally, set a JSON config, such as:
 ```json
 {
