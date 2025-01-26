@@ -16,6 +16,11 @@ Raycast-g4f supports integration with any custom **OpenAI-compatible API**. This
 > [!TIP]
 > You can also set a custom model as the default in the "Default Model" preference.
 
+### Next steps
+
+- If you're only using the extension for custom APIs, and want to disable all the built-in free providers, there's an easy toggle at Preferences -> General -> Hide Default Providers.
+
+
 ## Getting started: Ollama
 
 Connecting Ollama is basically the same as adding a custom API!
